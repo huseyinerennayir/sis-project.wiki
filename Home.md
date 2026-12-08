@@ -68,4 +68,7 @@ The initial project structure, C++ build configuration, Dockerfile and Bash scri
 - Week 2 milestone: 100% complete
 
 C++ database integration, CRUD operations, reset and push scripts, automated testing and CI/CD are planned for Week 3.
+## Weekly Progress Reports
 
+- [Week 1 - Progress Report](Week-1---Progress-Report)
+- [Week 2 - Progress Report](Week-2---Progress-Report)

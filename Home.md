@@ -22,8 +22,8 @@ The main objective is to develop a containerized student information management 
 | Phase | Objective | Status |
 |---|---|---|
 | Week 1 | Project Setup and Planning | Completed |
-| Week 2 | Docker and Bash Integration | Planned |
-| Week 3 | C++ Development, Database Integration and Testing | Planned |
+| Week 2 | Docker and Bash Integration | Completed |
+| Week 3 | C++ Development, Database Integration and Testing | In Progress |
 
 ## Important Dates
 

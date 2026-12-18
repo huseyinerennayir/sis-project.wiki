@@ -1,9 +1,51 @@
-<h1><span>Student Information System — Project Wiki</span></h1><h2><span>Project Overview</span></h2><p><span>A C++17 Student Information System using PostgreSQL, Docker, Bash scripting and GitHub Actions.</span></p><p><strong><span>Final Version: v1.0</span></strong></p><p><strong><span>Technical Project Status: Completed</span></strong></p><h2><span>Project Roadmap</span></h2>
-Phase | Status
--- | --
-Week 1 — Project Setup and Planning | Completed
-Week 2 — Docker and Bash Orchestration | Completed
-Week 3 — Application, Testing and Documentation | Completed
-Final Release v1.0 | Completed
+# Student Information System — Project Wiki
 
-<h2><span>Final Achievements</span></h2><ul><li><p><span>All CRUD operations implemented.</span></p></li><li><p><span>All five required management scripts completed.</span></p></li><li><p><span>Transaction management, input validation and logging implemented.</span></p></li><li><p><span>All 32 automated test scenarios passed.</span></p></li><li><p><span>ShellCheck passed without errors.</span></p></li><li><p><span>GitHub Actions CI passed.</span></p></li><li><p><span>Independent Ubuntu installation and testing completed.</span></p></li><li><p><span>Database persistence and reset verified.</span></p></li><li><p><span>ARM64 and AMD64 image execution verified.</span></p></li><li><p><span>Final documentation completed.</span></p></li><li><p><span>Docker Hub v1.0 and latest images published.</span></p></li><li><p><span>GitHub Release v1.0 published.</span></p></li></ul><h2><span>Weekly Progress Reports</span></h2><ul><li><p><a href="Week-1---Progress-Report"><span>Week 1 – Progress Report</span></a></p></li><li><p><a href="Week-2---Progress-Report"><span>Week 2 – Progress Report</span></a></p></li><li><p><a href="Week-3---Progress-Report"><span>Week 3 – Progress Report</span></a></p></li></ul><h2><span>Technical Documentation</span></h2><ul><li><p><a href="System-Architecture-and-Testing"><span>System Architecture and Testing</span></a></p></li></ul><h2><span>Final Project Links</span></h2><ul><li><p><a href="https://github.com/huseyinerennayir/sis-project"><span>GitHub Repository</span></a></p></li><li><p><a href="https://github.com/huseyinerennayir/sis-project/releases/tag/v1.0"><span>GitHub Release v1.0</span></a></p></li><li><p><a href="https://hub.docker.com/r/huseyinerennayir/sis-project-app"><span>Docker Hub</span></a></p></li></ul><p><span>All technical development, testing, documentation and release objectives have been successfully completed.</span></p>
+## Project Overview
+
+A C++17 Student Information System using PostgreSQL, Docker, Bash scripting and GitHub Actions.
+
+**Final Version:** v1.0
+
+**Technical Project Status:** Completed
+
+## Project Roadmap
+
+| Phase | Status |
+| --- | --- |
+| Week 1 — Project Setup and Planning | Completed |
+| Week 2 — Docker and Bash Orchestration | Completed |
+| Week 3 — Application, Testing and Documentation | Completed |
+| Final Release v1.0 | Completed |
+
+## Final Achievements
+
+- All CRUD operations implemented.
+- All five required management scripts completed.
+- Transaction management, error handling, input validation and logging implemented.
+- All 32 automated test scenarios passed.
+- ShellCheck passed without errors.
+- GitHub Actions CI passed.
+- Independent Ubuntu installation and testing completed.
+- Database persistence and reset verified.
+- ARM64 and AMD64 image execution verified.
+- Final documentation completed.
+- Docker Hub v1.0 and latest images published.
+- GitHub Release v1.0 published.
+
+## Weekly Progress Reports
+
+- [Week 1 – Progress Report](Week-1-%E2%80%90-Progress-Report)
+- [Week 2 – Progress Report](Week-2-%E2%80%90-Progress-Report)
+- [Week 3 – Progress Report](Week-3---Progress-Report)
+
+## Technical Documentation
+
+- [System Architecture and Testing](System-Architecture-and-Testing)
+
+## Final Project Links
+
+- [GitHub Repository](https://github.com/huseyinerennayir/sis-project)
+- [GitHub Release v1.0](https://github.com/huseyinerennayir/sis-project/releases/tag/v1.0)
+- [Docker Hub](https://hub.docker.com/r/huseyinerennayir/sis-project-app)
+
+All technical development, testing, documentation and release objectives have been successfully completed.

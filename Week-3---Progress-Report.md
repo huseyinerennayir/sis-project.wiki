@@ -15,11 +15,10 @@
 
 ### Final GitHub Activity
 
-- 25 meaningful commits
+- At least 25 meaningful commits
 - 17 opened issues
-- 16 merged pull requests
+- 17 merged pull requests
 - At least 5 self-reviews
-
 
 ### Final Status
 
